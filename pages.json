@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "酒店保洁派单看板",
+        "navigationBarBackgroundColor": "#103c40",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}
